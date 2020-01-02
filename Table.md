@@ -1,5 +1,9 @@
-# Histogram
-## Histograms representing reads that align with the mobile element are given a white striped pattern.
+# Table of Insertions
+
+# ID
+
+Each insertion is identified by its insertion site in genomic coordinates with the following format:
+`<chromosome>:<coordinate>`
 
 # Gene names
 ## Description
@@ -14,15 +18,23 @@ The gene name is colored red when the insertion is found within the exon of the 
 The gene name is colored orange when the insertion is found within the intronic regeion
 
 When the insertion falls outside of a gene the nearest gene is displayed and the color demonstrates the distance from that gene. The colors range from green (closer) to blue (further).
+
 |Distance | Color |
-|-|-|
-|    1 - 300   bp | ![grad1] |
-|  301 - 1000  bp | ![grad2] |
-| 1001 - 3000  bp | ![grad3] |
-| 3001 - 10000 bp | ![grad4] |
-|  10001 | ![grad5] |
+|-:|-|
+|    1 - 300   bps | ![grad1] |
+|  301 - 1000  bps | ![grad2] |
+| 1001 - 3000  bps | ![grad3] |
+| 3001 - 10000 bps | ![grad4] |
+| > 10001 bps | ![grad5] |
 
+# Pr or Assess
 
+When using TIPseqHunter this column is named Pr and the values represent the probability that this is a real insertion defined by TIPseqHunter.
+When using MELT this column is named Assess and displays the 'assess' metric output by melt for the insertion
+
+# UCSC
+
+This column provides a link to the UCSC genome browser viewing the same region of the genome as seen in TranspoScope.
 
 
 
