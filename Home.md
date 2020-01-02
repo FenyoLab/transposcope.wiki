@@ -1,16 +1,11 @@
 # TranspoScope
 ### A Tool for Interactive Visualization of Evidence of Retrotransposon Insertions
 
-#### Examples
-##### An example showing strong evidence of an insertion
-This example shows strong evidence as there are ~100 bridging reads where one read aligns to the reference sequence and the pair aligns to the LINE-1 reference.
+Transposcope is a package which is used to evaulate potential retrotransposon insertions which have been identified by either MELT or TIPseqHunter (A generic input type will be added in later releases).
 
-http://openslice.fenyolab.org/transposcope/transpoScope.html?area=pancreatic&patientFolder=A31&type=A31-Normal#chrX-81746649(1)
+As novel insertions are not present within the reference genome, reads are unable to be aligned correctly. TranspoScope solves this problem by creating a localized reference sequence that matches what was proposed by either MELT or TIPseqHunter. Reads which aligned to regions flanking the novel insertion are then realigned to the localized sequence.
 
-##### An example showing little evidence of the insertion being real
-This example does not show much evidence of the insertion being real as there are only three bridging reads. In addition, many of the reads which match the LINE-1 reference sequence do not have a pair which matches the reference genome.
-
-http://openslice.fenyolab.org/transposcope/transpoScope.html?area=pancreatic&patientFolder=A31&type=A31-Normal#chr6-37876353(5)
+TranspoScope includes a functionality to visualize and assess the realigned regions within a web based visualization.
 
 ## Installation instructions 
 
@@ -29,14 +24,50 @@ Alternatively, transposcope can be installed into the current conda environment 
 ```console
 conda install transposcope
 ```
+
+#### TIPseq Examples
+##### An example showing strong evidence of an insertion
+This example shows strong evidence as there are ~800 bridging reads where one read aligns to the reference sequence and the pair aligns to the LINE-1 reference.
+
+[![Likely Insertion](./images/tipseq_likely_insertion.png)](https://fenyolab.github.io/transposcope_ui/#/dashboard/ungrouped/ungrouped/melt_full?locus=chr1-113888412)
+
+[interactive visualization link](https://fenyolab.github.io/transposcope_ui/#/dashboard/ungrouped/ungrouped/melt_full?locus=chr1-113888412)
+
+
+##### An example showing less evidence of the insertion being real
+This example is more difficult to classify as there is only one bridging reads and 10 junction reads supporting the insertion.
+
+[![Likely Insertion](./images/tipseq_unlikely_insertion.png)](https://fenyolab.github.io/transposcope_ui/#/dashboard/ungrouped/ungrouped/melt_full?locus=chr1-121142693)
+
+[interactive visualization link](https://fenyolab.github.io/transposcope_ui/#/dashboard/ungrouped/ungrouped/melt_full?locus=chr1-121142693)
+
+
+#### Whole Genome Sequencing Examples
+##### An example showing strong evidence of an insertion
+This example shows strong evidence of there being an insertion. There are many bridging reads on both the 3' and 5' ends of the insertion as well as many junction reads which match the proposed LINE-1 reference sequence.
+
+[![Likely Insertion](./images/wgs_likely_insertion.png)](https://fenyolab.github.io/transposcope_ui/#/dashboard/ungrouped/ungrouped/melt_full?locus=chr11-94951204)
+
+[interactive visualization link](https://fenyolab.github.io/transposcope_ui/#/dashboard/ungrouped/ungrouped/melt_full?locus=chr11-94951204)
+
+##### An example showing almost no evidence of an insertion
+This example shows little evidence that there really is an insertion at this locus. Junction reads on the 5' flaning side match 3 bases of the proposed LINE-1 reference sequence with no other matches.
+
+[![Likely Insertion](./images/wgs_unlikely_insertion.png)](https://fenyolab.github.io/transposcope_ui/#/dashboard/ungrouped/ungrouped/melt_full?locus=chr2-159882972)
+
+[interactive visualization link](https://fenyolab.github.io/transposcope_ui/#/dashboard/ungrouped/ungrouped/melt_full?locus=chr2-159882972)
+
+
+
 ## General Use
 ### Generating Plots
 
 ```console
-transposcope align <index> <bam> <me_reference> <host_reference> <sample_id>
+transposcope align <index_type> <index> <bam> <me_reference> <host_reference> <sample_id>
 ```
 | Input | Discription |
 |-|-|
+|index_type    | The program used to identify the insertion sites { tipseqhunter or melt } |
 |index         | Index table|
 |bam           | Bam file containing reads|
 |me_reference  | The reference sequence of the mobile element being evaluated|
