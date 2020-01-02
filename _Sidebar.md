@@ -3,7 +3,7 @@
 * [Overview][overview]
 * [Installation Instructions][installation]
 * [Usage][usage]
-  * [Realignment][realignmnet]
+  * [Realignment][realignment]
   * [Visualization][viewing]
 * [Publishing to GitHub][github]
 * [Example][example]
