@@ -16,11 +16,11 @@ The gene name is colored orange when the insertion is found within the intronic 
 When the insertion falls outside of a gene the nearest gene is displayed and the color demonstrates the distance from that gene. The colors range from green (closer) to blue (further).
 |Distance | Color |
 |-|-|
-|   1 - 300   bp | ![grad1] |
-| 301 - 1000  bp | ![grad2] |
-|1001 - 3000  bp | ![grad3] |
-|3001 - 10000 bp | ![grad4] |
-|> 10001 | ![grad5] |
+|    1 - 300   bp | ![grad1] |
+|  301 - 1000  bp | ![grad2] |
+| 1001 - 3000  bp | ![grad3] |
+| 3001 - 10000 bp | ![grad4] |
+|  10001 | ![grad5] |
 
 
 
@@ -30,7 +30,7 @@ When the insertion falls outside of a gene the nearest gene is displayed and the
 [hg19 genes]: https://genome.ucsc.edu/cgi-bin/hgTables?clade=mammal&org=Human&db=hg19
 [hg38 genes]: https://genome.ucsc.edu/cgi-bin/hgTables?clade=mammal&org=Human&db=hg38
 [grad1]: https://placehold.it/15/b4da04/000000?text=+
-[grad2]: https://placehold.it/15/3cd304/000000?text=+
-[grad3]: https://placehold.it/15/04cc3b/000000?text=+
-[grad4]: https://placehold.it/15/04c5a3/000000?text=+
+[grad2]: https://placehold.it/15/87c132/000000?text=+
+[grad3]: https://placehold.it/15/5ba861/000000?text=+
+[grad4]: https://placehold.it/15/2f8f8f/000000?text=+
 [grad5]: https://placehold.it/15/0377be/000000?text=+
