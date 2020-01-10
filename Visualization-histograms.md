@@ -1,6 +1,13 @@
 # Visualization Panel
 
-INSERT TIPseq IMAGE WITH NUMBERS
+[![visualization panel](./images/visualization_panel.png)](https://fenyolab.github.io/transposcope_ui/#/dashboard/ungrouped/ungrouped/melt_full?locus=chr1-222405788)
+
+This sample demonstrates a insertion identified using MELT and whole-genome sequencing data.
+
+## Vertical rectangles
+There are two types of vertical rectangle:
+1. A dark blue rectangle indiciates where the mobile element sequence begins (![start])
+2. A light blue rectangle shows the region containing target site duplications (MELT only) (![tsd])
 
 ## Histograms
 
@@ -40,7 +47,7 @@ Possible read configurations:
 
 
 
-Any histogram that overlaps with the mobile element is given white stripes. 
+Any histogram that overlaps with the mobile element is given diagonal white stripes. 
 
 [gg]: https://placehold.it/15/999999/000000?text=+
 [gbg]: https://placehold.it/15/db1a1a/000000?text=+
@@ -55,4 +62,7 @@ Any histogram that overlaps with the mobile element is given white stripes.
 [jn]: https://placehold.it/15/888800/000000?text=+
 [mm]: https://placehold.it/15/173a6e/000000?text=+
 [mn]: https://placehold.it/15/666644/000000?text=+
+
+[start]:https://placehold.it/15/0000FF/000000?text=+ 
+[tsd]: https://placehold.it/15/48c2e0/000000?text=+
 

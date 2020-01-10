@@ -1,4 +1,4 @@
-# Visualization Options
+# Options Panel
 
 ## Stats
 This displays information output by either MELT or TIPseqHunter regarding the currently selected insertion.
