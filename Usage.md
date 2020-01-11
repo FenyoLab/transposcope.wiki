@@ -15,15 +15,15 @@ transposcope align <index_type> <index> <bam> <me_reference> <host_reference> <s
 
 #### Optional Flags
 + `--genes <path/to/refFlat.txt>`
-  + This flag will add the nearest gene to the insertion table within the visualization. Use the refFlat file that matches the reference genome.
+  + This flag will add the nearest gene to the insertion table within the visualization. Use the refFlat.txt file that matches the reference genome.
 + `--group1 <group_name>`
   + Outer level group name used for grouping samples together
 + `--group2 <group_name>`
   + Inner level group name used for grouping samples together.
-  + An example would be the outer level group being the sample id and the inner level group being the sample type (Normal, Met etc...)
+  + An example would be the outer level group being the sample id and the inner level group being the sample type (Normal, Met, etc.)
 + `--keep_files`
-  + This flag will keep the intermediate files created in a directory called 'output'
-There are additional optional parameters which can be viewed by passing the help flag.
+  + This flag will keep the intermediate files created in a directory called 'output'.
+There are additional optional parameters that can be viewed by passing the help flag.
 ```console
 transposcope align --help
 ```
@@ -39,12 +39,12 @@ transposcope view path/to/alignment/output/web
 1. Create a new repository on GitHub.
 https://help.github.com/en/articles/creating-a-new-repository
 
-2. Initialize git in the web folder output from the align step.
+2. Initialize git in the web folder output from the aligning step.
 ```console
 cd <path/to/alignment/output/web>
 git init
 git add .
-git commit -m 'commiting generated plots'
+git commit -m 'committing generated plots'
 ```
 
 3. Link the Github repository created in **step 1** to your local git folder
