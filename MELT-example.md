@@ -6,8 +6,8 @@ This example file makes use of simulated TIPseq data.
 ```
 melt_example
 ├── bam
-│   ├── NA12878.chr22.example.bam
-│   └── NA12878.chr22.example.bam.bai
+│   ├── NA12878.chr22.example.bam
+│   └── NA12878.chr22.example.bam.bai
 ├── melt_example.vcf
 └── reference
     ├── Homo_sapiens_L1.L1HS.fa
@@ -46,9 +46,8 @@ cd melt_example
 ```console
 transposcope align melt melt_example.vcf bam/NA12878.chr22.example.bam reference/Homo_sapiens_L1.L1HS.fa reference/hg38/ melt_example
 ```
-4. Two folders will be created, 'output' and 'web'. To view the coverage using the viewer run:
+4. Two folders are created, 'output' and 'web'. To view the coverage using the viewer run:
 ```console
 transposcope view web
 ```
 5. To stop the viewer press ctrl+c when the terminal window is selected
-kkj
