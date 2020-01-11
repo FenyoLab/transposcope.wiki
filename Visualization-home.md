@@ -6,7 +6,7 @@ The following image is an example of the home page that is shown when TranspoSco
 
 There are three dropdown selection boxes which are labeled (1), (2) and (3) in the figure.
 
-1. This corresponds to the --group1 flag specified during realignment (the default is ungrouped)
+1. This corresponds to the --group1 flag specified during [realignment](https://github.com/FenyoLab/transposcope/wiki/Usage#generating-plots) (the default is ungrouped)
 2. This dropdown corresponds to the --group2 flag specified during realignment (the default is ungrouped)
 3. This dropdown corresponds to the sample_id provided during realignment
 
