@@ -1,3 +1,5 @@
+## Visualization Main Page
+
 ![Visualization Main](./images/visualization_main.png)
 
 The visualization comprises of three panels:
