@@ -7,8 +7,8 @@ This example file makes use of simulated TIPseq data.
 ```
 tipseqhunter_example
 ├── bam
-│   ├── tipseq.chr22.example.bam
-│   └── tipseq.chr22.example.bam.bai
+│   ├── tipseq.chr22.example.bam
+│   └── tipseq.chr22.example.bam.bai
 ├── insertion_sites.repred
 └── reference
     ├── Homo_sapiens_L1.L1HS.fa
